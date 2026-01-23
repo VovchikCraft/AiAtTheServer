@@ -1,0 +1,8 @@
+ai_enabled: "&aAI Chat enabled! Your messages are now hidden from global chat."
+ai_disabled: "&cAI Chat disabled. You are back in global chat."
+auto_disabled_multiplayer: "&eA second player joined! AI auto-chat disabled. Use /ai on to enable it manually."
+auto_enabled_singleplayer: "&eYou are the only player. AI auto-chat enabled!"
+admin_global_off: "&c[Admin] AI features have been globally disabled."
+admin_global_on: "&a[Admin] AI features are now allowed."
+admin_disabled_global: "&cAI is currently disabled by admins."
+no_permission: "&cYou do not have permission."

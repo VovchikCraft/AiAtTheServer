@@ -1,0 +1,15 @@
+name: AiAtTheServer
+version: 1.0
+main: AiAtTheServer
+api-version: 1.21
+commands:
+  ai:
+    description: Toggle AI chat
+    usage: /ai <on|off>
+  aia:
+    description: Admin commands for AI
+    usage: /aia <disable|allow>
+permissions:
+  ai.admin:
+    description: Allows admin control of AI
+    default: op

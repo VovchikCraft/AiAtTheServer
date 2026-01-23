@@ -1,0 +1,8 @@
+ai_enabled: "&aKI-Chat aktiviert! Deine Nachrichten sind privat."
+ai_disabled: "&cKI-Chat deaktiviert."
+auto_disabled_multiplayer: "&eEin zweiter Spieler ist beigetreten! Auto-KI deaktiviert."
+auto_enabled_singleplayer: "&eDu bist alleine. Auto-KI aktiviert!"
+admin_global_off: "&c[Admin] KI wurde global deaktiviert."
+admin_global_on: "&a[Admin] KI ist jetzt erlaubt."
+admin_disabled_global: "&cKI ist momentan deaktiviert."
+no_permission: "&cDu hast keine Rechte."

@@ -1,0 +1,9 @@
+# Available languages: en, ua, de
+language: en
+
+# If true, AI turns on automatically when there is only 1 player online.
+# If a second player joins, AI turns off.
+auto-enable-single-player: true
+
+# The "Instruction" for the AI. Tell it who it is.
+ai-system-prompt: "You are a helpful AI assistant on a Minecraft server. Keep answers short and fun."
