@@ -1,0 +1,8 @@
+ai_enabled: "&aChat IA activé ! Vos messages sont maintenant cachés du chat global."
+ai_disabled: "&cChat IA désactivé. Vous êtes maintenant à nouveau dans le chat global."
+auto_disabled_multiplayer: "&eUn second joueur a rejoint ! Chat IA automatique désactivé. Utilisez /ai on pour l'activer manuellement."
+auto_enabled_singleplayer: "&eVous êtes le seul joueur. Chat IA automatique activé !"
+admin_global_off: "&c[Admin] Les fonctionnalités IA ont été désactivées globalement."
+admin_global_on: "&a[Admin] Les fonctionnalités IA sont maintenant autorisées."
+admin_disabled_global: "&cL'IA est actuellement désactivée par les administrateurs."
+no_permission: "&cVous n'avez pas la permission."
